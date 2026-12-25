@@ -1,1 +1,0 @@
-import{ar as e,in as t}from"./breathe-CQJI9oo2.js";var n=new t;n.setOptions({imageOrientation:`flipY`,premultiplyAlpha:`none`,colorSpaceConversion:`none`});var r=new t;r.setOptions({premultiplyAlpha:`none`,colorSpaceConversion:`none`});var i=async(t,i=!0)=>{let a=new e(await(i?n:r).loadAsync(t));return a.flipY=!1,a.needsUpdate=!0,a};export{i as t};
